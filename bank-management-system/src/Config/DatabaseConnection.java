@@ -18,7 +18,11 @@ public class DatabaseConnection {
     }
 
     public static void CloseConnection(Connection connection) throws SQLException {
-        connection.close();
+        if (connection != null) {
+            connection.close();
+        } else {
+            System.out.println("connection is not closed");
+        }
 
     }
 
