@@ -1,4 +1,4 @@
-package jdbcRepository.jdbc;
+package Repository.jdbcRepository;
 
 public class jdbctransaction {
 

@@ -14,10 +14,6 @@ public class Main {
             e.printStackTrace();
 
         }
-        try {
-            Config.DatabaseConnection.CloseConnection(connection);
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
+
     }
 }

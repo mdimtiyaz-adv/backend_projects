@@ -3,8 +3,6 @@ package Config;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
-import java.sql.Time;
-import java.util.TimeZone;
 
 public class DatabaseConnection {
 
@@ -15,15 +13,6 @@ public class DatabaseConnection {
     public static Connection getConnection() throws SQLException {
 
         return DriverManager.getConnection(url, username, password);
-    }
-
-    public static void CloseConnection(Connection connection) throws SQLException {
-        if (connection != null) {
-            connection.close();
-        } else {
-            System.out.println("connection is not closed");
-        }
-
     }
 
 }
