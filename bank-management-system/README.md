@@ -181,6 +181,11 @@ The primary learning objectives of this project are:
 - Introduce database transaction management.
 - Add unit and integration testing.
 - Migrate the application to Spring Boot in a future version.
+  
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
