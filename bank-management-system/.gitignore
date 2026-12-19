@@ -1,0 +1,13 @@
+# Compiled Java output
+out/
+*.class
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+.env.*
