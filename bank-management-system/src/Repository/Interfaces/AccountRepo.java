@@ -18,7 +18,5 @@ public interface AccountRepo {
 
     public List<Account> findAll();
 
-    public void update(Account account);
-
-    public void updateStatus(int accountId, String status);
+    public void updateStatus(int accountId, String accountstatus);
 }
