@@ -1,6 +1,6 @@
 package Domain;
 
-public class Custumer {
+public class Customer {
     private int customerID;
     private String customernName;
     private String email;
@@ -8,7 +8,7 @@ public class Custumer {
     private String address;
     private String status;
 
-    public Custumer(int customerID, String customernName, String email, String phoneNumber, String address,
+    public Customer(int customerID, String customernName, String email, String phoneNumber, String address,
             String status) {
         this.customerID = customerID;
         this.customernName = customernName;
@@ -26,7 +26,7 @@ public class Custumer {
         this.customerID = customerID;
     }
 
-    public String getCustomernName() {
+    public String getCustomerName() {
         return customernName;
     }
 

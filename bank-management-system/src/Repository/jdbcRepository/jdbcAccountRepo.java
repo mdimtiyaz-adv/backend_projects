@@ -15,7 +15,7 @@ import Repository.Interfaces.AccountRepo;
 import Exception.DatabaseException;
 
 public class JdbcAccountRepo implements AccountRepo {
-    
+
     private Account mapRow(ResultSet data) throws SQLException {
 
         int accountId = data.getInt("account_id");
